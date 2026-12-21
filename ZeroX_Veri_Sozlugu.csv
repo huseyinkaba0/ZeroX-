@@ -1,0 +1,48 @@
+﻿Alan,Açıklama,Tür,Birim veya kategori,Eksik (%),Rol
+AppID,Oyun kimliği,kimlik,AppID,0.0000,Kimlik
+Name,Oyun başlığı,metin,oyun adı,0.0026,Dışarıda
+Release date,Yayın tarihi,tarih,takvim günü,0.0000,Öznitelik veya türetme girdisi
+Estimated owners,Tahmini sahip sayısı,sıralı,kişi aralığı,0.0000,Dışarıda – sonuç sonrası bilgi riski
+Peak CCU,Eşzamanlı kullanıcı zirvesi,sayısal,kişi,0.0000,Dışarıda – sonuç sonrası bilgi riski
+Required age,Yaş sınırı,sayısal,yıl,0.0000,Öznitelik veya türetme girdisi
+Price,Mağaza fiyatı,sayısal,USD,0.0000,Öznitelik veya türetme girdisi
+Discount,İndirim alanı,sayısal,kaynak değeri,3.2697,Dışarıda
+DLC count,Ek içerik sayısı,sayısal,adet,0.0000,Dışarıda
+About the game,Mağaza açıklaması,metin,serbest metin,5.4714,Öznitelik veya türetme girdisi
+Supported languages,Desteklenen diller,kategorik,dil listesi,0.0000,Öznitelik veya türetme girdisi
+Full audio languages,Seslendirme dilleri,kategorik,dil listesi,0.0000,Öznitelik veya türetme girdisi
+Reviews,İnceleme metni,metin,serbest metin,91.7549,Dışarıda – sonuç sonrası bilgi riski
+Header image,Kapak görseli,metin,URL,0.0550,Dışarıda
+Website,Web sitesi,metin,URL,62.0472,Öznitelik veya türetme girdisi
+Support url,Destek sayfası,metin,URL,57.6425,Öznitelik veya türetme girdisi
+Support email,Destek adresi,metin,e-posta,16.5951,Dışarıda
+Windows,Windows desteği,ikili,evet/hayır,0.0000,Öznitelik veya türetme girdisi
+Mac,Mac desteği,ikili,evet/hayır,0.0000,Öznitelik veya türetme girdisi
+Linux,Linux desteği,ikili,evet/hayır,0.0000,Öznitelik veya türetme girdisi
+Metacritic score,Metacritic değerlendirmesi,sayısal,puan,0.0000,Dışarıda – sonuç sonrası bilgi riski
+Metacritic url,Metacritic sayfası,metin,URL,97.2569,Dışarıda
+User score,Kullanıcı değerlendirmesi,sayısal,puan,0.0000,Dışarıda – sonuç sonrası bilgi riski
+Positive,Olumlu yorumlar,sayısal,adet,0.0000,Hedef hesabı – doğrudan sızıntı
+Negative,Olumsuz yorumlar,sayısal,adet,0.0000,Hedef hesabı – doğrudan sızıntı
+Score rank,Puan sıralaması,sıralı,sıra,93.9016,Dışarıda – sonuç sonrası bilgi riski
+Achievements,Başarım sayısı,sayısal,adet,0.0000,Öznitelik veya türetme girdisi
+Recommendations,Tavsiye sayısı,sayısal,adet,0.0000,Dışarıda – sonuç sonrası bilgi riski
+Notes,Ek notlar,metin,serbest metin,80.8932,Dışarıda
+Average playtime forever,Ortalama toplam oyun süresi,sayısal,dakika,0.0000,Dışarıda – sonuç sonrası bilgi riski
+Average playtime two weeks,Son iki haftada ortalama oyun süresi,sayısal,dakika,0.0000,Dışarıda – sonuç sonrası bilgi riski
+Median playtime forever,Medyan toplam oyun süresi,sayısal,dakika,0.0000,Dışarıda – sonuç sonrası bilgi riski
+Median playtime two weeks,Son iki haftada medyan oyun süresi,sayısal,dakika,0.0000,Dışarıda – sonuç sonrası bilgi riski
+Developers,Geliştiriciler,kategorik,firma adları,5.4132,Dışarıda
+Publishers,Yayıncılar,kategorik,firma adları,5.7175,Dışarıda
+Categories,Mağaza kategorileri,kategorik,etiket listesi,5.7347,Öznitelik veya türetme girdisi
+Genres,Oyun türleri,kategorik,tür listesi,5.3934,Öznitelik veya türetme girdisi
+Tags,Topluluk etiketleri,kategorik,etiket listesi,46.4376,Dışarıda – sonuç sonrası bilgi riski
+Screenshots,Ekran görüntüleri,metin,URL listesi,3.8602,Dışarıda
+Movies,Tanıtım videoları,metin,bağlantılar,80.9175,Dışarıda
+Initial price,Başlangıç fiyatı,sayısal,kaynak fiyat alanı,79.1338,Dışarıda
+Discount percent,İndirim yüzdesi,sayısal,%,79.1338,Dışarıda
+Content descriptors,İçerik tanımları,kategorik,tanım listesi,95.7295,Dışarıda
+Last updated,Son güncelleme,tarih,kaynak tarihi,79.1338,Dışarıda
+Uses AI,Yapay zekâ kullanım beyanı,kategorik,kaynak etiketi,0.2224,Dışarıda
+AI disclosure,Yapay zekâ açıklaması,metin,serbest metin,85.3842,Dışarıda
+iyi_karsilanma,En az 50 yorumda olumlu payı ≥ %80,ikili,0 / 1,0,Hedef (30.322 oyun)
