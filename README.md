@@ -1,26 +1,75 @@
-# ZeroX · FET445
+# ZeroX · Steam oyunları ne zaman çok olumlu karşılanıyor?
+
+FET445 Veri Madenciliği dönem projesi  
 Hüseyin KABA · 23040301086
 
-## Araştırma
+## Proje
 
-En az 50 yorumlu Steam oyunlarında %80 olumlu yorum eşiği araştırıldı. Nihai Random Forest modeli bağımsız testte %66,60 Macro F1 elde etti. Notebook ve Python dosyası aynı analizin iki biçimidir. Sadece birini çalıştırın.
+Bir Steam oyununun mağaza bilgilerine (fiyat, tür, platform, dil desteği gibi) bakarak oyunun çok olumlu karşılanıp karşılanmayacağını tahmin ediyoruz. "Çok olumlu", en az 50 yorum almış bir oyunda olumlu yorum oranının %80 veya üstü olması demek.
+
+Veri: [Steam Games Dataset, Fronkon Games (Kaggle)](https://www.kaggle.com/datasets/fronkongames/steam-games-dataset). 156.468 oyundan en az 50 yorumu olan 30.322 oyun kullanıldı. Bunların 24.257'si eğitim, 6.065'i test için ayrıldı.
+
+## Sonuç
+
+Seçilen model Random Forest. Test kümesi model seçiminde kullanılmadı.
+
+| Ölçüt | Çapraz doğrulama | Test | Çoğunluk modeli (test) |
+|---|---:|---:|---:|
+| Doğruluk | %68,26 | %68,06 | %55,55 |
+| Macro F1 | %66,82 | %66,60 | %35,71 |
+| ROC-AUC | 0,7444 | 0,7463 | 0,5000 |
+| Average Precision | 0,7717 | 0,7790 | 0,5555 |
+
+Beş katlı çapraz doğrulamada modellerin karşılaştırması:
+
+| Model | Macro F1 |
+|---|---:|
+| Random Forest | %66,82 |
+| Lojistik regresyon + TF-IDF | %66,58 |
+| Extra Trees | %65,81 |
+| Lojistik regresyon | %64,48 |
+| Karar ağacı | %62,81 |
+| Çoğunluk modeli | %35,71 |
+
+Model çok olumlu oyunların %80,08'ini, diğer oyunların %53,04'ünü doğru buldu.
+
+## Dosyalar
+
+| Dosya | İçerik |
+|---|---|
+| `HuseyinKaba_23040301086_ZeroX_FET445.ipynb` | Çalıştırılmış defter. Kod, grafikler ve yorumlar burada |
+| `HuseyinKaba_23040301086_ZeroX_FET445.py` | Aynı kodun Python dosyası |
+| `HuseyinKaba_23040301086_ZeroX_FET445_ProjectOutline.pdf` | Proje önerisi |
+| `ZeroX_Ekip_Karsilastirma.csv` | Bütün modellerin sonuç tablosu |
+| `ZeroX_Secim_Sikligi.csv` | ANOVA F ile seçilen özniteliklerin kaç katta seçildiği |
+| `ZeroX_Veri_Sozlugu.csv` | Sütunların açıklamaları |
+| `requirements.txt` | Gerekli paketler |
 
 ## Çalıştırma
 
-1. Python 3.11 veya 3.12 ile boş bir ortam açın. Paketleri `python -m pip install -r requirements.txt` ile kurun. Jupyter kullanıyorsanız `HuseyinKaba_23040301086_ZeroX_FET445_1.ipynb` dosyasını açıp tüm hücreleri sırayla çalıştırın.
-2. [Fronkon Games veri setindeki](https://www.kaggle.com/datasets/fronkongames/steam-games-dataset) games.csv dosyasını çalışma klasörüne koyun veya ZEROX_CSV değişkenini dosya yoluna ayarlayın. Yerel dosya yoksa KaggleHub güncel sürümü indirmeyi dener. Bu işlem internet ve gerekirse Kaggle hesabı gerektirir.
-3. Komut satırı seçeneği için `python HuseyinKaba_23040301086_ZeroX_FET445_1.py` çalıştırın. Grafik penceresi açılırsa sonraki adıma geçmek için kapatın. Başsız çalıştırmak için MPLBACKEND değişkenine Agg değerini verin. Çıktılar aynı klasöre kaydedilir. Önceki dosyaları korumak için boş bir çalışma dizini kullanın.
+Sonuçları görmek için defteri açmak yeterli, çıktılar içinde kayıtlı. Yeniden çalıştırmak Colab'da bir saatten uzun sürebilir.
 
-## Sonuçları kontrol etme
+**Google Colab:** Defteri yükleyin ve hücreleri sırayla çalıştırın. Veri Kaggle'dan otomatik indirilir.
 
-- 1–7. bölümler 156.468 × 46 ham tabloyu 30.322 oyuna indirir. AppID sırası ve 42 tohumu ile tabakalı ayrım 24.257 eğitim ve 6.065 test gözlemi verdi.
-- 8–15. bölümlerde eğitim grafikleri, beş katlı karşılaştırma, parametre aramaları ve TF-IDF deneyi yer alır. ZeroX_Akademik_Performans_Tablosu.csv kat ortalamalarını ve örnek standart sapmaları verir. GridSearchCV özetlerindeki standart sapma ise popülasyon tanımını kullanır.
-- 16–18. bölümlerde sabit modelin tek test tahmininden ZeroX_Test_Tahminleri.csv, ZeroX_Nihai_Test_Sonuclari.csv, ZeroX_Feature_Importance.csv ve ZeroX_Hata_Analizi.csv üretilir. Kayıtlı matris TN 1430, FP 1266, FN 671, TP 2698. Teste bakarak ayar seçmeyin.
-- Kaynak sürüm kimliği ilk çalışmada kaydedilmedi. Tekrar çalıştırıldığında yazılan SHA-256 değerini ve CSV sürümünü saklayın. Boyut eşleşmesi tek başına sürüm eşitliğini kanıtlamaz. Güncel verilerde sayılar değişebilir. Metin ve kayıtlı çıktılar ilk Colab çalışmasına aittir.
-- Gereksinim sürümleri yerel deneme ortamına aittir. Kod akışı 1.200 sentetik satır, azaltılmış ağaç sayıları ve tek işlemle denendi. Orijinal verideki deney sonuçları Colab çalışmamdan alınmıştır. KaggleHub indirmesi denenmedi.
-- Yedek ZIP çalışma sırasında bölüm 13'te oluşturulur. Sonraki CSV dosyaları ayrıca kaydedilir. Joblib modelleri özel Python fonksiyonlarına bağlıdır. Güvenilir bir kaynaktan aldığınız modeli açarken aynı fonksiyon tanımlarını yükleyin.
+**Bilgisayarda:** Python 3.11 veya üstü gerekir.
 
-Kaynaklar ve yöntem sınırlılıkları defterin sonundadır. Ham veri, rapor ve sunum bu kod paketinde yer almaz.
+```
+python -m pip install -r requirements.txt
+python HuseyinKaba_23040301086_ZeroX_FET445.py
+```
 
-## Ek karşılaştırma
-Son hücre ANOVA F ve Extra Trees deneylerini aynı katlarda yürütür. Test kümesini yeniden puanlamaz. Yalnızca daha önce kaydedilen nihai Random Forest test skorları tabloda yer alır. Son hücre sekizden fazla adayın tüm katlarını tekrar eğittiği için zaman alabilir. Ekip karşılaştırma tablosu ve seçim sıklığı kaydedilmiş Colab çıktılarından dışarı aktarıldı. Tekrar çalıştırıldığında kat bazlı ayrıntılar ZeroX_Ek_Katlar.csv ve ZeroX_Secilenler.csv dosyalarına yazılır.
+`games.csv` dosyasını aynı klasöre koyarsanız o kullanılır. Dosya başka yerdeyse yolunu `ZEROX_CSV` ortam değişkenine yazın. Dosya yoksa program veriyi Kaggle'dan indirmeyi dener. Python dosyası grafik penceresi açarsa devam etmesi için pencereyi kapatın.
+
+Rastgelelik tohumu 42'dir. Kaggle'daki veri güncellenirse sonuçlar değişebilir. Kullanılan `games.csv` dosyasının SHA-256 değeri:
+
+```
+7ad4cf951d25c6799cd1fc7f76a46ffbdd02e9c8cef71bfe4574ac981787ab40
+```
+
+## Sınırlılıklar
+
+- Sonuçlar yalnızca en az 50 yorum almış oyunlar için geçerlidir.
+- Fiyat ve dil desteği gibi bilgiler çıkıştan sonra değişmiş olabilir.
+- Random Forest eğitim verisinde çok daha yüksek sonuç aldı (%93,98), yani aşırı öğrenme eğilimi var.
+
+Ayrıntılar ve kaynakça defterin sonundadır.
