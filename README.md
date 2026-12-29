@@ -46,6 +46,7 @@ Model çok olumlu oyunların %80,08'ini, diğer oyunların %53,04'ünü doğru b
 | `HuseyinKaba_23040301086_ZeroX_FET445_ProjectOutline.pdf` | Proje önerisi |
 | `HuseyinKaba_23040301086_ZeroX_FET445_ProjectReport.pdf` | Final raporu |
 | `HuseyinKaba_23040301086_ZeroX_FET445_Presentation.pptx` | Sunum slaytları |
+| `HuseyinKaba_23040301086_ZeroX_FET445_Presentation.mp4` | Sunum videosu |
 | `ZeroX_Ekip_Karsilastirma.csv` | Bütün modellerin sonuç tablosu |
 | `ZeroX_Secim_Sikligi.csv` | ANOVA F ile seçilen özniteliklerin kaç katta seçildiği |
 | `ZeroX_Veri_Sozlugu.csv` | Sütunların açıklamaları |
