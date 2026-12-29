@@ -73,6 +73,15 @@ Rastgelelik tohumu 42'dir. Kaggle'daki veri güncellenirse sonuçlar değişebil
 7ad4cf951d25c6799cd1fc7f76a46ffbdd02e9c8cef71bfe4574ac981787ab40
 ```
 
+## Veri seti
+
+Kullanılan `games.csv`, `veri` klasöründe sıkıştırılmış ve iki parçaya bölünmüş olarak duruyor (GitHub 100 MB'tan büyük dosya kabul etmiyor). Kaynak: [Steam Games Dataset, Fronkon Games](https://www.kaggle.com/datasets/fronkongames/steam-games-dataset).
+
+Açmak için iki parçayı da indirin.
+
+- Windows: 7-Zip ile `games.csv.xz.001` dosyasına sağ tıklayıp çıkartın. Çıkan dosya `games.csv.xz` ise onu da bir kez daha çıkartın.
+- Linux veya macOS: `cat veri/games.csv.xz.0* | xz -d > games.csv`
+
 ## Sınırlılıklar
 
 - Sonuçlar yalnızca en az 50 yorum almış oyunlar için geçerlidir.
